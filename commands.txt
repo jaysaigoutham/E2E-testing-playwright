@@ -1,0 +1,6 @@
+npm test 
+
+playwright test --ui
+playwright show-report
+npm test -- -g "login fails with wrong password"
+npm test -- -g'login fails with wrong password' --debug
